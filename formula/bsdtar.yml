@@ -1,5 +1,5 @@
 summary: BSD tar
 webpage: https://www.libarchive.org/
 version: 3.8.11
-bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.2-amd64/releases/download/2026.11.27/bsdtar-3.8.11-freebsd-14.2-amd64.release.tar.xz
-bin-sha: 91bc1df754a43b02e69b9589e4fb1ee32577a2896c2edb8ff5bbe0e1c15f5ac3
+bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.2-amd64/releases/download/2026.11.30/bsdtar-3.8.11-freebsd-14.2-amd64.release.tar.xz
+bin-sha: 1f2c5ae63adc14d0a039dca038ff820bd1e161970e4cd58863bd90a42a6e738e

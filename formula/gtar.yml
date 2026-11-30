@@ -1,5 +1,5 @@
 summary: GNU version of the tar archiving utility
 webpage: https://www.gnu.org/software/tar
 version: 1.35
-bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.2-amd64/releases/download/2026.11.27/gtar-1.35-freebsd-14.2-amd64.release.tar.xz
-bin-sha: 7dee3db166144d4ff9a6de0979b94625634d414f762e8d8e58aade841b442920
+bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.2-amd64/releases/download/2026.11.30/gtar-1.35-freebsd-14.2-amd64.release.tar.xz
+bin-sha: 29141cedf8865a3b2c5632e6328caf942629ac53bcb4c96e6c212161db26841c

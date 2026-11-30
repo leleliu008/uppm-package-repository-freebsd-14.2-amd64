@@ -1,5 +1,5 @@
 summary: Yet another assembler, a complete reimplementation of NASM
 webpage: https://github.com/yasm/yasm
-version: 2026.11.27
-bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.2-amd64/releases/download/2026.11.27/yasm-2026.11.27-freebsd-14.2-amd64.release.tar.xz
-bin-sha: 21671021e3d7ce971bc66d62c4bd76f84966562b45cbc368882727af5f6bffc6
+version: 2026.11.30
+bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.2-amd64/releases/download/2026.11.30/yasm-2026.11.30-freebsd-14.2-amd64.release.tar.xz
+bin-sha: 66bd2cdadc7bf9c3421abebaf37d520946ab1b1caac260f961b786b691c981c6
