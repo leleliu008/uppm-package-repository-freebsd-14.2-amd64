@@ -1,5 +1,5 @@
 summary: Classic UNIX line editor
 webpage: https://www.gnu.org/software/ed
 version: 1.22.6
-bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.2-amd64/releases/download/2026.11.30/ed-1.22.6-freebsd-14.2-amd64.release.tar.xz
-bin-sha: c1cc995d63b7052581ec697b33b2ee2b50d784c9d39782f4b6bff33c1559755e
+bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.2-amd64/releases/download/2026.12.07/ed-1.22.6-freebsd-14.2-amd64.release.tar.xz
+bin-sha: e2854a9b1067722bacfb72495e44f6321cd6e2b1a8cbb0995f693636fe31cbb0

@@ -1,5 +1,5 @@
 summary: A free and open-source lexer generator for C/C++, Go and Rust with a focus on generating fast code
 webpage: https://re2c.org/
 version: 4.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.2-amd64/releases/download/2026.11.30/re2c-4.2-freebsd-14.2-amd64.release.tar.xz
-bin-sha: eb21ac03f72b980ee0334e162241ea9c14d81441fa8fcb27744d6c1c4cc5d7d4
+bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.2-amd64/releases/download/2026.12.07/re2c-4.2-freebsd-14.2-amd64.release.tar.xz
+bin-sha: bbc50e805ae1d6b298e371065ef18d30713197fadee2eda9ca56f429802ecaa4
