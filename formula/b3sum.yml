@@ -1,5 +1,5 @@
 summary: A command line utility for calculating BLAKE3 hashes
 webpage: https://github.com/BLAKE3-team/BLAKE3
 version: 1.8.9
-bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.2-amd64/releases/download/2026.12.07/b3sum-1.8.9-freebsd-14.2-amd64.release.tar.xz
-bin-sha: c00d844f7227f5ffc0725c550521ab2bbe3bce7abb3024bbc5c37d063c71e8e3
+bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.2-amd64/releases/download/2026.12.31/b3sum-1.8.9-freebsd-14.2-amd64.release.tar.xz
+bin-sha: 5f3b6262d5353d48256426184ef6e6212a6692a927de9a4eb8e2d60ca64db6f4

@@ -1,5 +1,5 @@
 summary: A command-line option parsing utility
 webpage: https://github.com/util-linux/util-linux
 version: 2.42.4
-bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.2-amd64/releases/download/2026.12.07/getopt-2.42.4-freebsd-14.2-amd64.release.tar.xz
-bin-sha: 36cc219526ff99537bada4f53c5f477cc92f73364a0bd0ba42c02959d8c29557
+bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.2-amd64/releases/download/2026.12.31/getopt-2.42.4-freebsd-14.2-amd64.release.tar.xz
+bin-sha: ab34f1927fdd05f426b2014e5439e40dd2c3faa35f1205210f28822f70f2f11b

@@ -1,5 +1,5 @@
 summary: Utility for directing compilation
 webpage: https://www.gnu.org/software/make
 version: 4.4.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.2-amd64/releases/download/2026.12.07/gmake-4.4.1-freebsd-14.2-amd64.release.tar.xz
-bin-sha: 038fffe25877b10899416e92f9316b5e979a0d6043dbb05dfb1b3708028b2a94
+bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.2-amd64/releases/download/2026.12.31/gmake-4.4.1-freebsd-14.2-amd64.release.tar.xz
+bin-sha: cb364f71f6bfcf97a1a8dacee34e1a958609166a1e910677f304c76c0a153165

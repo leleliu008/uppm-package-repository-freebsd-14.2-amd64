@@ -1,5 +1,5 @@
 summary: A command-line tool for transferring data from/to an HTTP, HTTPS or FTP server
 webpage: https://curl.se/
 version: 8.23.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.2-amd64/releases/download/2026.12.07/curl-8.23.0-freebsd-14.2-amd64.release.tar.xz
-bin-sha: cd0ca09e0f1510bfd0f7f43a5e0cb8b7fce1d2fc65e6036259529e0544187ec0
+bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.2-amd64/releases/download/2026.12.31/curl-8.23.0-freebsd-14.2-amd64.release.tar.xz
+bin-sha: a10dc1c4ee622eb6cc9141c80ea74492a47f92015ddbd50c81044bba66205228
